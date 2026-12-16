@@ -12,6 +12,7 @@
 import React, { useRef } from 'react';
 import {
   ScrollView,
+  type ScrollViewInstance,
   StyleSheet,
   Text,
   View,
@@ -41,7 +42,7 @@ export default function BracketView({
   participantMap,
   onMatchPress,
 }: Props) {
-  const scrollRef = useRef<ScrollView>(null);
+  const scrollRef = useRef<ScrollViewInstance>(null);
 
   return (
     <ScrollView

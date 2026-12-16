@@ -122,7 +122,7 @@ async function nativeExport(md: string, fileName: string): Promise<void> {
 
   const file = new File(Paths.cache, fileName);
   file.create({ overwrite: true });
-  file.write(md);
+  file.writeSync(md);
 
   await Sharing.shareAsync(file.uri, {
     mimeType: 'text/markdown',

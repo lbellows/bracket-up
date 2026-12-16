@@ -15,6 +15,7 @@ import {
   StyleSheet,
   Text,
   TextInput,
+  type TextInputInstance,
   TouchableOpacity,
   View,
 } from 'react-native';
@@ -33,7 +34,7 @@ export default function NewTournamentScreen() {
   const [name, setName] = useState('');
   const [participants, setParticipants] = useState<Participant[]>([]);
   const [inputName, setInputName] = useState('');
-  const inputRef = useRef<TextInput>(null);
+  const inputRef = useRef<TextInputInstance>(null);
 
   const addParticipant = useCallback(() => {
     const trimmed = inputName.trim();
