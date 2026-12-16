@@ -16,14 +16,14 @@
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
-    "expo": "~57.0.27",
-    "expo-constants": "~57.0.14",
+    "expo": "~57.0.34",
+    "expo-constants": "~57.0.25",
     "expo-file-system": "~57.0.5",
     "expo-font": "~57.0.1",
-    "expo-linking": "~57.0.12",
-    "expo-router": "~57.0.25",
-    "expo-sharing": "~57.0.22",
-    "expo-splash-screen": "~57.0.9",
+    "expo-linking": "~57.0.14",
+    "expo-router": "~57.0.32",
+    "expo-sharing": "~57.0.27",
+    "expo-splash-screen": "~57.0.12",
     "expo-status-bar": "~57.0.1",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -44,8 +44,13 @@
     "@types/react": "~19.2.2",
     "babel-preset-expo": "~57.0.0",
     "jest": "^30.5.1",
-    "jest-expo": "~57.0.5",
+    "jest-expo": "~57.0.6",
     "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.13",
+    "test-exclude": "^7.0.2"
   },
   "private": true,
   "jest": {
