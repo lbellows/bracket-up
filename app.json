@@ -2,7 +2,7 @@
   "expo": {
     "name": "BracketUp",
     "slug": "bracketup",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
@@ -19,7 +19,7 @@
         "backgroundColor": "#0f172a"
       },
       "package": "com.bracketup.app",
-      "versionCode": 3,
+      "versionCode": 4,
       "permissions": [],
       "blockedPermissions": [
         "android.permission.INTERNET",
